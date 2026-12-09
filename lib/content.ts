@@ -164,11 +164,34 @@ export const openSource = [
   },
 ];
 
-export const beyond: { title: string; detail: string }[] = [
+export type PressLink = { label: string; url: string };
+
+export const press: { tennis: PressLink[]; swimming: PressLink[] } = {
+  tennis: [
+    { label: "Penn State News: Behrend wins AMCC championship (All-Tournament Team)", url: "https://www.psu.edu/news/behrend/story/behrend-mens-tennis-team-wins-amcc-championship-1" },
+    { label: "AMCC Player of the Week, April 2026", url: "https://www.amccsports.org/sports/mten/aotw/MTEN_POTW_04-13-2026" },
+    { label: "AMCC: Behrend wins fifth straight title", url: "https://amccsports.org/sports/mten/2025-26/releases/AMCC_Championship" },
+    { label: "Behrend Athletics: AMCC Player of the Week, March 2025", url: "https://www.psblions.com/sports/mten/2024-25/releases/20250303mfgy99" },
+    { label: "Trib HSSN: Section 3-2A doubles champions (Hampton)", url: "https://tribhssn.triblive.com/hampton-boys-tennis-team-sees-net-gains/" },
+    { label: "Trib HSSN: Qualified for the PIAA singles tournament", url: "https://tribhssn.triblive.com/after-claiming-wpial-singles-title-severin-harmon-sewickley-academy-tennis-turn-attention-to-team-success/" },
+  ],
+  swimming: [
+    { label: "SwimCloud: WPIAL and PIAA Class 2A results", url: "https://www.swimcloud.com/swimmer/1422205/" },
+    { label: "Trib HSSN: Hampton heads into WPIAL championships", url: "https://tribhssn.triblive.com/hampton-boys-head-into-wpial-swim-championships-with-great-expectations/" },
+  ],
+};
+
+export const beyond: { title: string; detail: string; links?: PressLink[] }[] = [
   {
     title: "Varsity tennis",
     detail:
-      "NCAA Division III at Penn State Behrend. Went 17-0 in singles, won the AMCC conference title, and made the AMCC All-Tournament Team and Player of the Week.",
+      "NCAA Division III at Penn State Behrend. Went 17-0 in singles, won the AMCC conference title, and made the AMCC All-Tournament Team and Player of the Week. At Hampton High School: WPIAL Section 3-2A doubles champion and PIAA singles qualifier.",
+    links: press.tennis,
+  },
+  {
+    title: "Swimming",
+    detail: "Two-sport athlete at Hampton High School; swam at the WPIAL and PIAA Class 2A championships.",
+    links: press.swimming,
   },
   {
     title: "Languages",

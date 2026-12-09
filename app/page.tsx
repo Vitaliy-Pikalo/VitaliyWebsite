@@ -199,6 +199,19 @@ export default function Home() {
                   <div key={b.title}>
                     <dt className="font-medium text-bone">{b.title}</dt>
                     <dd className="mt-1 max-w-prose text-sm leading-relaxed">{b.detail}</dd>
+                    {b.links && (
+                      <dd className="mt-2">
+                        <ul className="space-y-1 text-sm">
+                          {b.links.map((l) => (
+                            <li key={l.url}>
+                              <a href={l.url} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                                {l.label}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </dd>
+                    )}
                   </div>
                 ))}
               </dl>
