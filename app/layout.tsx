@@ -3,6 +3,7 @@ import "@fontsource-variable/inter";
 import "@fontsource/cinzel/600.css";
 import "@fontsource/cinzel/700.css";
 import "./globals.css";
+import { personJsonLd } from "@/lib/structured-data";
 
 const description =
   "Computer engineering student at Penn State building AI products, ML systems, and full-stack apps.";
@@ -17,11 +18,13 @@ export const metadata: Metadata = {
     url: "https://www.vitaliypikalo.com",
     siteName: "Vitaliy Pikalo",
     type: "website",
+    images: [{ url: "/headshot.jpg", width: 600, height: 600, alt: "Vitaliy Pikalo" }],
   },
   twitter: {
     card: "summary",
     title: "Vitaliy Pikalo",
     description,
+    images: ["/headshot.jpg"],
   },
 };
 
@@ -36,7 +39,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
