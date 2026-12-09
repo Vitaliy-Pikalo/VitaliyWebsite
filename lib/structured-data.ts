@@ -1,4 +1,4 @@
-import { profile } from "./content";
+import { press, profile } from "./content";
 
 const SITE = "https://www.vitaliypikalo.com";
 
@@ -30,6 +30,11 @@ export const personJsonLd = {
         "Computer engineering",
         "Quantitative finance",
       ],
+      subjectOf: [...press.tennis, ...press.swimming].map((p) => ({
+        "@type": "CreativeWork",
+        name: p.label,
+        url: p.url,
+      })),
       sameAs: [profile.linkedin, profile.github, "https://huggingface.co/VitaliyPik"],
     },
     {
