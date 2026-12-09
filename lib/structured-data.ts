@@ -4,7 +4,7 @@ const SITE = "https://www.vitaliypikalo.com";
 
 // Person + WebSite JSON-LD so search engines can tie every profile to one person.
 // Add a headshot at public/headshot.jpg and set HEADSHOT to "/headshot.jpg" to include "image".
-const HEADSHOT: string | null = null;
+const HEADSHOT: string | null = "/headshot.jpg";
 
 export const personJsonLd = {
   "@context": "https://schema.org",

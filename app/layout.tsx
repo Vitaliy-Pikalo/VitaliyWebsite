@@ -18,11 +18,13 @@ export const metadata: Metadata = {
     url: "https://www.vitaliypikalo.com",
     siteName: "Vitaliy Pikalo",
     type: "website",
+    images: [{ url: "/headshot.jpg", width: 600, height: 600, alt: "Vitaliy Pikalo" }],
   },
   twitter: {
     card: "summary",
     title: "Vitaliy Pikalo",
     description,
+    images: ["/headshot.jpg"],
   },
 };
 
