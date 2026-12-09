@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import SideNav from "@/components/SideNav";
 import Spotlight from "@/components/Spotlight";
 import { ExternalIcon, GitHubIcon, LinkedInIcon, MailIcon } from "@/components/icons";
@@ -10,6 +11,10 @@ import {
   profile,
   projects,
 } from "@/lib/content";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://www.vitaliypikalo.com/" },
+};
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
   return (
