@@ -185,7 +185,7 @@ export const beyond: { title: string; detail: string; links?: PressLink[] }[] = 
   {
     title: "Varsity tennis",
     detail:
-      "NCAA Division III at Penn State Behrend. Went 17-0 in singles, won the AMCC conference title, and made the AMCC All-Tournament Team and Player of the Week. At Hampton High School: WPIAL Section 3-2A doubles champion and PIAA singles qualifier.",
+      "NCAA Division III at Penn State Behrend. Went 20-2 in singles in 2025–26 (17-0 in AMCC play), won the AMCC conference title, and made the AMCC All-Tournament Team and Player of the Week. At Hampton High School: WPIAL Section 3-2A doubles champion and PIAA singles qualifier.",
     links: press.tennis,
   },
   {
@@ -199,7 +199,8 @@ export const beyond: { title: string; detail: string; links?: PressLink[] }[] = 
   },
   {
     title: "Chess and poker",
-    detail: "Founded a campus chess club. Built a Texas Hold'em bot before the trading bot.",
+    detail: "US Chess rated tournament player from 2014 to 2018 (109 rated games). Founded a campus chess club. Built a Texas Hold'em bot before the trading bot.",
+    links: [{ label: "US Chess rating record", url: "https://ratings.uschess.org/player/15479327" }],
   },
   {
     title: "Warcraft III",
